@@ -87,7 +87,12 @@ Tweet {
   overflow-y: auto;
   scrollbar-gutter: stable;
   align-horizontal: center;
-  
+}
+
+.scrollbar-size-test {
+  scrollbar-size: 3 1;
+  scrollbar-color: white;
+  scrollbar-background: black;
 }
 
 .scrollable {
@@ -97,6 +102,7 @@ Tweet {
   height: 20;
   align-horizontal: center;
   layout: vertical;
+  /*scrollbar-size: 20 20;*/
 }
 
 .code {
@@ -119,7 +125,6 @@ TweetBody {
   color: $text-panel;
   height: auto;
   padding: 0 1 0 0;
- 
 }
 
 .button {
